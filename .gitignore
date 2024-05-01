@@ -1,0 +1,29 @@
+# Build & target output
+/target
+**/*.rs.bk
+
+# Environment & credentials
+.env
+.env.*
+!.env.example
+*.session
+*.session-*
+cookies.txt
+*.key
+*.pem
+
+# Runtime data, downloads, logs & databases
+/downloads
+/data
+*.log
+*.db
+*.sqlite*
+
+# Nested Go project
+/musicbot-go
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
