@@ -1,0 +1,25 @@
+locale = "ja"
+
+# Commands
+cmd.start = "Start"
+cmd.help = "Help"
+
+# Messages
+msg.start = "Welcome to MusicBot!"
+msg.help = "Help information"
+
+# Tabs
+tab.for_you = "For You"
+tab.trending = "Trending"
+tab.mood = "Mood"
+tab.genres = "Genres"
+
+# Buttons
+btn.lyrics = "Lyrics"
+btn.download = "Download"
+btn.similar = "Similar"
+
+# Moods
+mood.chill = "Chill"
+mood.happy = "Happy"
+mood.sad = "Sad"

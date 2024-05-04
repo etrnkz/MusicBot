@@ -1,0 +1,33 @@
+locale = "es"
+
+cmd.start = "Inicio"
+cmd.help = "Ayuda"
+cmd.search = "Buscar"
+cmd.recognize = "Reconocer"
+cmd.download = "Descargar"
+
+msg.start = "?? ?Bienvenido a MusicBot!\n\nEnv?ame un archivo de audio, mensaje de voz, video o enlace musical para identificar canciones."
+msg.help = "?? *Comandos de MusicBot*"
+msg.recognizing = "?? *Reconociendo m?sica...*"
+msg.recognition_success = "? *Canci?n Identificada*\n\n?? *{title}*\n?? {artist}"
+
+tab.for_you = "?? Para Ti"
+tab.trending = "?? Tendencias"
+tab.mood = "?? Estado de ?nimo"
+tab.genres = "?? G?neros"
+tab.chill = "?? Relax"
+tab.workout = "?? Ejercicio"
+tab.party = "?? Fiesta"
+tab.sad = "?? Triste"
+tab.instrumentals = "?? Instrumentales"
+
+btn.lyrics = "?? Letra"
+btn.karaoke = "?? Karaoke"
+btn.download = "?? Descargar"
+btn.similar = "?? Similares"
+
+mood.chill = "?? Relax"
+mood.workout = "?? Ejercicio"
+mood.happy = "?? Feliz"
+mood.sad = "?? Triste"
+mood.party = "?? Fiesta"
