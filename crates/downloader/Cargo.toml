@@ -1,0 +1,16 @@
+[package]
+name = "musicbot-downloader"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+musicbot-common = { path = "../common" }
+musicbot-extractor = { path = "../extractor" }
+tokio.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+async-trait.workspace = true
+uuid.workspace = true
+zip = "2"
