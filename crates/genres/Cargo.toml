@@ -1,0 +1,8 @@
+[package]
+name = "musicbot-genres"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+musicbot-common = { path = "../common" }
+async-trait.workspace = true
