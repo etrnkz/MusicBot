@@ -1,0 +1,9 @@
+[package]
+name = "musicbot-vision"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+musicbot-common = { path = "../common" }
+tracing.workspace = true
+async-trait.workspace = true

@@ -1,0 +1,13 @@
+[package]
+name = "musicbot-assistant"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+musicbot-common = { path = "../common" }
+musicbot-database = { path = "../database" }
+musicbot-recommendation = { path = "../recommendation" }
+tracing.workspace = true
+async-trait.workspace = true
+rand.workspace = true
+dashmap.workspace = true
