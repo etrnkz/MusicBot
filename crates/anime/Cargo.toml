@@ -1,0 +1,11 @@
+[package]
+name = "musicbot-anime"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+musicbot-common = { path = "../common" }
+musicbot-recommendation = { path = "../recommendation" }
+serde_json.workspace = true
+async-trait.workspace = true
+reqwest.workspace = true

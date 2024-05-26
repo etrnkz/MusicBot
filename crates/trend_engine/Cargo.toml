@@ -1,0 +1,11 @@
+[package]
+name = "musicbot-trend-engine"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+musicbot-common = { path = "../common" }
+musicbot-cache = { path = "../cache" }
+serde_json.workspace = true
+async-trait.workspace = true
+reqwest.workspace = true
