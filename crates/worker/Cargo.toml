@@ -1,0 +1,20 @@
+[package]
+name = "musicbot-worker"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+musicbot-common = { path = "../common" }
+musicbot-database = { path = "../database" }
+musicbot-cache = { path = "../cache" }
+musicbot-recognizer = { path = "../recognizer" }
+musicbot-extractor = { path = "../extractor" }
+musicbot-downloader = { path = "../downloader" }
+musicbot-metadata = { path = "../metadata" }
+musicbot-personalization = { path = "../personalization" }
+musicbot-recommendation = { path = "../recommendation" }
+tokio.workspace = true
+tracing.workspace = true
+anyhow.workspace = true
+dotenvy = "0.15"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
