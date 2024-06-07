@@ -1,0 +1,39 @@
+[package]
+name = "musicbot-bot"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+musicbot-common = { path = "../common" }
+musicbot-database = { path = "../database" }
+musicbot-cache = { path = "../cache" }
+musicbot-recognizer = { path = "../recognizer" }
+musicbot-extractor = { path = "../extractor" }
+musicbot-downloader = { path = "../downloader" }
+musicbot-metadata = { path = "../metadata" }
+musicbot-i18n = { path = "../i18n" }
+musicbot-lyrics = { path = "../lyrics" }
+musicbot-mood-engine = { path = "../mood_engine" }
+musicbot-personalization = { path = "../personalization" }
+musicbot-recommendation = { path = "../recommendation" }
+musicbot-playlists = { path = "../playlists" }
+musicbot-tabs = { path = "../tabs" }
+musicbot-playlist-engine = { path = "../playlist_engine" }
+musicbot-assistant = { path = "../assistant" }
+musicbot-vision = { path = "../vision" }
+musicbot-trend-engine = { path = "../trend_engine" }
+musicbot-anime = { path = "../anime" }
+musicbot-memory = { path = "../memory" }
+dotenvy = "0.15"
+teloxide = { version = "0.13", features = ["macros", "webhooks"] }
+tokio.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+uuid.workspace = true
+dashmap.workspace = true
+tracing-subscriber.workspace = true
+chrono.workspace = true
+sqlx = { version = "0.8", features = ["postgres", "runtime-tokio", "chrono", "uuid"] }
